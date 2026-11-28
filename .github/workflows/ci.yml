@@ -53,7 +53,7 @@ jobs:
       - name: Autenticarse en AWS
         uses: aws-actions/configure-aws-credentials@v4
         with:
-          role-to-assume: arn:aws:iam::148356746431:role/rol-ec2-proyecto-cloud
+          role-to-assume: arn:aws:iam::148356746431:role/rol-github-proyecto-cloud
           aws-region: eu-south-2
       - name: Localizar instancia EC2
         run: |
